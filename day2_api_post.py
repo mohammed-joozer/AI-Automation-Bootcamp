@@ -14,7 +14,7 @@ def send_lead_to_crm(name, email):
     # 2. Headers: Batane ke liye ke hum JSON bhej rahe hain
     headers = {
         "Content-Type": "application/json"
-    }
+    }k
 
     try:
         # 3. Request: Ab ye function ke andar hai, toh isay 'payload' nazar aa raha hai
