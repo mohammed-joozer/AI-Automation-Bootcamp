@@ -1,0 +1,21 @@
+=== AI AUTOMATION AGENCY LOG ===
+
+Sender: Ali (Real Estate Builder)
+Category: [HOT_LEAD]
+Extracted Info:
+Budget: $3,500
+Requirement: The client wants to integrate an AI automation system into their agency.
+Draft Reply:
+Thank you for your interest in our AI automation solutions. To schedule a meeting, please book a slot via 'calendly.com/agency-meeting'. We will review your requirements and discuss how our solutions can meet your agency's needs within your budget of $3,500.
+
+AI Automation Team.
+--------------------------------------------------
+Sender: Zainab (Old Client)
+Category: [SUPPORT]
+Extracted Info:
+N/A (Not a Hot Lead)
+Draft Reply:
+Ticket #1002 has been generated for your concern, and our team is actively looking into the matter. We will investigate the cause of the web scraper's malfunction and work towards resolving the issue as soon as possible. You will be notified once a resolution or update is available.
+
+AI Automation Team
+--------------------------------------------------
