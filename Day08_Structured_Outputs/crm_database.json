@@ -1,0 +1,25 @@
+[
+    {
+        "client_name": "Sarah",
+        "company": "BioHealth",
+        "budget_usd": 8500,
+        "services": [
+            "AI web scraper"
+        ],
+        "is_urgent": true,
+        "priority": "\ud83d\udd25 HIGH PRIORITY (VIP)",
+        "assigned_to": "Senior Agency Partner"
+    },
+    {
+        "client_name": null,
+        "company": null,
+        "budget_usd": 500,
+        "services": [
+            "Python scripting",
+            "Excel sheet cleaning"
+        ],
+        "is_urgent": false,
+        "priority": "\ud83d\udfe2 STANDARD PRIORITY",
+        "assigned_to": "Junior Automation Consultant"
+    }
+]
