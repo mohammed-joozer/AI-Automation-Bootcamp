@@ -1,3 +1,4 @@
+# Day 8: Structured Outputs
 import os
 import json
 from dotenv import load_dotenv
